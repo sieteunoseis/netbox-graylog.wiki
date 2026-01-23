@@ -1,5 +1,3 @@
-# Search Behavior
-
 The plugin uses a multi-step search strategy to find logs for a device.
 
 ## Search Strategy

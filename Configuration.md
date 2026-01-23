@@ -1,5 +1,3 @@
-# Configuration
-
 Add the plugin to your NetBox configuration file (`configuration.py` or `plugins.py`):
 
 ```python

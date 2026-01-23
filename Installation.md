@@ -1,5 +1,3 @@
-# Installation
-
 ## Requirements
 
 | Component | Version |

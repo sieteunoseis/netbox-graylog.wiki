@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## Common Issues
 
 ### Tab Not Showing
