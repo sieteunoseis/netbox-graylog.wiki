@@ -1,5 +1,3 @@
-# NetBox Graylog Plugin
-
 Welcome to the NetBox Graylog Plugin documentation!
 
 This plugin displays recent [Graylog](https://graylog.org/) logs directly in [NetBox](https://netbox.dev/) Device and VirtualMachine detail pages, providing quick access to device logs without leaving NetBox.
