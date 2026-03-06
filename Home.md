@@ -7,6 +7,7 @@ This plugin displays recent [Graylog](https://graylog.org/) logs directly in [Ne
 - [Installation](Installation)
 - [Configuration](Configuration)
 - [Search Behavior](Search-Behavior)
+- [Permissions](Permissions)
 - [Troubleshooting](Troubleshooting)
 - [Changelog](https://github.com/sieteunoseis/netbox-graylog/blob/main/CHANGELOG.md)
 
